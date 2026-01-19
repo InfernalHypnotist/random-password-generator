@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #a9c7ec, #d6e2f3);
+}
+
+main {
+    background-color: #535350;
+    color: #a9c7ec;
+    padding: 2em;
+    border-radius: 0.75rem;
+    width: 90%;
+    max-width: 350px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    font-size: 1.4rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: right;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.center {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: auto;
+}
+
+input[type="number"] {
+    padding: 0.5em;
+    width: 100%;
+    border: 1px solid #a9c7ec;
+    border-radius: 5px;
+    text-align: center;
+    background-color: #fafafa;
+}
+
+input[type="checkbox"] {
+    accent-color: #a9c7ec;
+}
+
+button {
+    cursor: pointer;
+    background-color: #a9c7ec;
+    color: #535350;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    padding: 0.5em 1em;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #8cb0dc;
+}
+
+button:active {
+    background-color: rgba(140, 176, 220, 0.8);
+}
+
+input[type="text"] {
+    padding: 0.5em 1em;
+    width: 100%;
+    border: 1px solid #a9c7ec;
+    border-radius: 5px;
+    text-align: center;
+    background-color: #fafafa;
+}
+
+@media screen and (min-width: 500px) {
+    h1 { font-size: 1.6rem; }
+    input, label, button, p { font-size: 0.95rem; }
+}
